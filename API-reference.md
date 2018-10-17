@@ -2,13 +2,26 @@ API reference for the DB Interface. Those are subject to change.
 
 Use `Content-Type: application/json` header when sending requests that expect JSON.
 
-Template:
 
-## URL [REQUEST TYPE]
+## /login [POST]
 ### Request Body
+```
+{
+  "login": string
+  "password_hash": string
+}
+```
+
 ### Response Body
+```
+{
+  "error": "none"/error description
+}
+```
+
 #### Information
-* Implemented?
+* Not Yet Implemented
+
 
 ## /register_new_employee [POST]
 
@@ -22,6 +35,11 @@ Template:
 ```
 
 ### Response Body:
+```
+{
+  "error": "none"/error description
+}
+```
 
 #### Information
 * Implemented
@@ -36,3 +54,13 @@ Template:
 | 5 | ControllOperator
 | 6 | TruckDriver
 | 7 | DeliveryOperator
+
+
+
+## Template:
+
+## URL [REQUEST TYPE]
+### Request Body
+### Response Body
+#### Information
+* Implemented?

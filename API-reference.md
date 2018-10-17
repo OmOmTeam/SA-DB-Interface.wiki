@@ -16,11 +16,12 @@ Use `Content-Type: application/json` header when sending requests that expect JS
 ```
 {
   "error": "none"/error description
+  "access_rights": integer (see below)
 }
 ```
 
 #### Information
-* Not Yet Implemented
+* Implemented
 
 
 ## /register_new_employee [POST]

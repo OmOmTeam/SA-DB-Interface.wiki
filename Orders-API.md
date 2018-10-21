@@ -126,5 +126,10 @@ Note that you CAN'T use id's here.
 ```
 
 ### Response Body
+```
+{
+  'order_id': integer
+}
+```
 #### Information
 * Implemented, not tested

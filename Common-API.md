@@ -77,6 +77,24 @@ Use `Content-Type: application/json` header when sending requests that expect JS
 #### Information
 * Implemented
 
+## Template:
+
+## /get_access_rights [GET]
+### Request Parameters
+```
+login: string - required
+password_hash: string - required
+```
+
+### Response Body
+```
+{
+  access_rights: integer
+}
+```
+#### Information
+* Implemented
+
 
 ## Template:
 

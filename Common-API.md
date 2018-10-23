@@ -90,7 +90,7 @@ password_hash: string - required
 ### Response Body
 ```
 {
-  access_rights: integer
+  access_rights: **string**
 }
 ```
 #### Information

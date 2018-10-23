@@ -38,6 +38,7 @@ Use `Content-Type: application/json` header when sending requests that expect JS
 ### Response Body:
 ```
 {
+  "employee_id": integer
   "error": "none"/error description
 }
 ```

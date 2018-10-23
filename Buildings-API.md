@@ -2,6 +2,29 @@ API reference for the DB Interface. Those are subject to change.
 
 Use `Content-Type: application/json` header when sending requests that expect JSON.
 
+## /add_address [POST]
+### Request Body
+```
+{
+  "country": string 
+  "region": string
+  "city": string
+  "street": string, 
+  "building": string
+  "additional_info": string
+}
+```
+
+### Response Body
+```
+{
+  "error": "none"/error description
+  "address_id": integer
+}
+```
+
+#### Information
+* Implemented
 
 ## /add_warehouse [POST]
 ### Request Body
@@ -12,8 +35,8 @@ Use `Content-Type: application/json` header when sending requests that expect JS
   "region": string
   "city": string
   "street": string, 
-  "buildingNum": string
-  "additionalInfo": string
+  "building": string
+  "additional_info": string
 }
 ```
 
@@ -49,7 +72,7 @@ Use `Content-Type: application/json` header when sending requests that expect JS
      "region": string
      "city": string
      "street": string
-     "building_number": string
+     "building": string
      "additional_info": string
    }
    ...

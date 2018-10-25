@@ -52,11 +52,9 @@ Standard structure
 * Implemented
 
 ## /get_order_by_id [GET]
-### Request Body
+### Request Fields
 ```
-{
-    'order_id': integer
-}
+'order_id': integer
 ```
 ### Response Body
 Standard structure

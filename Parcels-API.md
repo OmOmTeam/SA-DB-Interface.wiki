@@ -32,16 +32,16 @@ parcel_id: integer
 {
   'error': 'none' / error description
   'parcel': {
-    'id': res[0],
-    'status': res[1],
-    'reciept_date': res[2],
-    'arrival_date': res[3],
-    'verify_code': res[4],
-    'volume': res[5],
-    'height': res[6],
-    'width': res[7],
-    'depth': res[8],
-    'weight': res[9]
+    'id': integer,
+    'status': string,
+    'reciept_date': datestring,
+    'arrival_date': datestring,
+    'verify_code': string,
+    'volume': float,
+    'height': float,
+    'width': float,
+    'depth': float,
+    'weight': float
   }
 }
 ```

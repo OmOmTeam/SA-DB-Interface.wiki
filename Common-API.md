@@ -96,6 +96,23 @@ password_hash: string - required
 #### Information
 * Implemented
 
+## /info_by_login [GET]
+### Request Parameters
+```
+login: string
+```
+### Response Body
+```
+{
+    "error": "none" / error description
+    "access_rights_id": integer
+    "login": string
+    "password_hash": string
+}
+```
+#### Information
+* Implemented
+
 
 ## Template:
 

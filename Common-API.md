@@ -96,7 +96,7 @@ password_hash: string - required
 #### Information
 * Implemented
 
-## /info_by_login [GET]
+## /user_by_login [GET]
 ### Request Parameters
 ```
 login: string
